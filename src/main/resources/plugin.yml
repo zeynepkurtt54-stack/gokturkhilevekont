@@ -1,0 +1,16 @@
+name: gokturkhilevekont
+version: 1.0.0
+main: com.gokturk.gokturkhilevekont.GokturkHileVeKontPlugin
+api-version: '1.21'
+author: Gokturk
+commands:
+  kont:
+    description: Oyuncuyu konta alir.
+    usage: /kont <oyuncu> <sebep>
+  kontsohbet:
+    description: Kontrol sohbetini acar/kapatir veya mesaj gonderir.
+    usage: /kontsohbet <ac|kapat|mesaj>
+  yetkilisohbet:
+    description: Yetkili sohbeti gonderir.
+    usage: /yetkilisohbet <mesaj>
+    
